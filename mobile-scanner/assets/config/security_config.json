@@ -1,0 +1,7 @@
+{
+  "jwtRefreshMinutes": 30,
+  "qrEncryptionVersion": "AES-256-GCM",
+  "qrSecretKey": "k8vE9Y0aP3Z1xL5mQ8uR4tW7yB2cN6jK1vX0zP9qM3w=",
+  "deviceBinding": true,
+  "sessionTimeoutMinutes": 1440
+}

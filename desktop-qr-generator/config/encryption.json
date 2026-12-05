@@ -1,0 +1,5 @@
+{
+  "cipher_algorithm": "AES-256-GCM",
+  "secret_key_base64": "k8vE9Y0aP3Z1xL5mQ8uR4tW7yB2cN6jK1vX0zP9qM3w=",
+  "nonce_length_bytes": 12
+}

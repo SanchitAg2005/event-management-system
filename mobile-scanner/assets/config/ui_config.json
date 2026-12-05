@@ -1,0 +1,8 @@
+{
+  "scannerCooldownMs": 1200,
+  "snackbarDurationMs": 1200,
+  "continuousScan": true,
+  "defaultFlash": false,
+  "defaultZoom": 1.0,
+  "themeMode": "dark"
+}

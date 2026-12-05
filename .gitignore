@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.env
+config.js
+!config.example.js
+
+# Build & Dependencies
+node_modules/
+.next/
+out/
+dist/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.iml
+*.apk
+*.aab
+*.exe
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Local SQLite Databases
+*.db
+*.sqlite
+*.sqlite3

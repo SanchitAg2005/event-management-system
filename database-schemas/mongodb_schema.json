@@ -1,0 +1,47 @@
+{
+  "_comment": "Exact MongoDB collection names and document schemas expected by the Sync Engine, Desktop QR Generator, and Registration Website.",
+  "database_name": "event_db",
+  "collections": {
+    "participants": {
+      "description": "One document per registered student/attendee.",
+      "sample_document": {
+        "registrationId": "ABC123",
+        "fullName": "Jane Doe",
+        "email": "jane@example.com",
+        "phone": "9876543210",
+        "collegeName": "Example Institute of Technology",
+        "course": "B.Tech",
+        "semester": "SEM 4",
+        "gender": "Female",
+        "createdAt": "2026-01-15T10:00:00.000Z"
+      }
+    },
+    "registrations": {
+      "description": "One document per participant-event enrollment.",
+      "sample_document": {
+        "registrationId": "ABC123",
+        "eventName": "Hackathon",
+        "teamId": "TEAM-01",
+        "createdAt": "2026-01-15T10:05:00.000Z"
+      }
+    },
+    "teams": {
+      "description": "One document per team.",
+      "sample_document": {
+        "teamId": "TEAM-01",
+        "teamName": "Code Ninjas",
+        "eventName": "Hackathon",
+        "leaderRegId": "ABC123",
+        "createdAt": "2026-01-15T10:05:00.000Z"
+      }
+    },
+    "teammembers": {
+      "description": "NOTE: Collection name is 'teammembers' (no underscore).",
+      "sample_document": {
+        "teamId": "TEAM-01",
+        "registrationId": "ABC123",
+        "role": "leader"
+      }
+    }
+  }
+}

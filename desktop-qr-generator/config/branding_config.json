@@ -1,0 +1,14 @@
+{
+  "event_name": "TECHNIKA 2026",
+  "primary_color": "#4F46E5",
+  "secondary_color": "#06B6D4",
+  "qr_foreground_color": "#ffff",
+  "qr_background_color": "#FFFFFF",
+  "transparent_background": false,
+  "qr_module_shape": "square",
+  "finder_pattern_style": "square",
+  "center_logo_path": "assets/brand/event_logo.png",
+  "center_logo_scale": 0.22,
+  "error_correction_level": "H",
+  "qr_resolution": 1024
+}

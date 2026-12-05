@@ -1,0 +1,7 @@
+{
+  "host": "smtp.gmail.com",
+  "port": 587,
+  "username": "organizer@example.com",
+  "password": "YOUR_APP_PASSWORD",
+  "fromName": "Event Management System"
+}

@@ -1,0 +1,8 @@
+{
+  "mongo_uri": "mongodb+srv://YOUR_MONGO_URI",
+  "database_name": "test",
+  "output_directory": "D:\\Technika QR Output",
+  "batch_size": 150,
+  "worker_threads": 4,
+  "connection_timeout_seconds": 10
+}

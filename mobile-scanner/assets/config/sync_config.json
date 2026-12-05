@@ -1,0 +1,8 @@
+{
+  "autoSyncOnLogin": true,
+  "autoSyncOnResume": true,
+  "autoSyncOnReconnect": true,
+  "batchUploadSize": 100,
+  "maxRetryCount": 5,
+  "enableDiagnostics": true
+}

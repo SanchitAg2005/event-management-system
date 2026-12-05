@@ -1,0 +1,30 @@
+{
+  "event_name": "My College Tech Fest 2026",
+  "organization": "Example University",
+  "events": [
+    {
+      "id": "hackathon",
+      "name": "24-Hour Hackathon",
+      "category": "Technical",
+      "type": "team",
+      "min_team_size": 2,
+      "max_team_size": 4
+    },
+    {
+      "id": "coding-contest",
+      "name": "Competitive Coding",
+      "category": "Technical",
+      "type": "solo",
+      "min_team_size": 1,
+      "max_team_size": 1
+    },
+    {
+      "id": "robo-race",
+      "name": "Robo Race",
+      "category": "Robotics",
+      "type": "team",
+      "min_team_size": 2,
+      "max_team_size": 4
+    }
+  ]
+}
